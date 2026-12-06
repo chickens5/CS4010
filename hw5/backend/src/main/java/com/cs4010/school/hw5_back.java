@@ -18,18 +18,18 @@ import com.cs4010.school.domain.Student;
 import com.cs4010.school.domain.StudentRepository;
 
 @SpringBootApplication
-public class hw3 implements CommandLineRunner {
-	private static final Logger logger = LoggerFactory.getLogger(hw3.class);
+public class hw5_back implements CommandLineRunner {
+	private static final Logger logger = LoggerFactory.getLogger(hw5_back.class);
 	private final StudentRepository repository;
 	private final AppUserRepository arepository;
 
-	public hw3(StudentRepository repository, AppUserRepository arepository) {
+	public hw5_back(StudentRepository repository, AppUserRepository arepository) {
 		this.repository = repository;
 		this.arepository = arepository;
 	}
 
 	public static void main(String[] args) {
-		SpringApplication.run(hw3.class, args);
+		SpringApplication.run(hw5_back.class, args);
 	}
 
 	@Override
