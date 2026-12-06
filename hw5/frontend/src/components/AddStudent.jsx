@@ -29,7 +29,10 @@ function AddStudent({ setStudents }) {
     };
 
     const handleChange = (event) => {
-        setStudent({ ...student, [event.target.name]: event.target.value });
+        const { name, value } = event.target;
+        // Student ID and Year accept digits only
+        if ((name === 'studentId' || name === 'year') && !/^\d*$/.test(value)) return;
+        setStudent({ ...student, [name]: value });
     }
 
     const fetchStudents = async () => {
