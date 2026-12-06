@@ -56,8 +56,12 @@ function EditStudent({ studentData, setStudents }) {
     }
 
     const handleChange = (event) => {
-        setStudent({ ...student, [event.target.name]: event.target.value });
+        const { name, value } = event.target;
+        // Year accepts digits only
+        if (name === 'year' && !/^\d*$/.test(value)) return;
+        setStudent({ ...student, [name]: value });
     }
+    
 // Edit button and the dialog for PUT
     return (
         <>

@@ -1,4 +1,4 @@
-package hw4.server;
+package hw5.server;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

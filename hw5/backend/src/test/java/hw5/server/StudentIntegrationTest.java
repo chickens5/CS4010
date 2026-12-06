@@ -1,4 +1,4 @@
-package hw4.server;
+package hw5.server;
 
 import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.ObjectMapper;
